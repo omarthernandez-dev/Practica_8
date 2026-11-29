@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Los Tuchos Baguettes · Awesome Since 2009</title>
+  <meta name="description" content="Baguettes, papas rellenas, wraps, sándwiches, ensaladas y hamburguesas en Guadalajara. Consulta el menú completo.">
+  <meta name="theme-color" content="#101010">
+  <!-- Fuentes: si no hay conexión, se usan las fuentes de respaldo definidas en styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS (CDN). Para producción se puede compilar con la CLI de Tailwind. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { carbon:'#171717', negro:'#101010', grafito:'#252525', mostaza:'#D6A62E', dorado:'#F0C75E', calido:'#F7F5EF', suave:'#B8B8B8' },
+      fontFamily: { display:['"Alfa Slab One"','Georgia','serif'], body:['"DM Sans"','system-ui','sans-serif'] }
+    }}};
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-carbon text-calido font-body antialiased">
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <!-- A. ENCABEZADO -->
+  <header class="site-header fixed top-0 inset-x-0 z-50 bg-negro/95 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#inicio" class="leading-tight" aria-label="Los Tuchos Baguettes, ir al inicio">
+        <span class="block font-display text-lg text-mostaza">Los Tuchos Baguettes</span>
+        <span class="block text-xs text-suave">Awesome Since 2009</span>
+      </a>
+      <nav aria-label="Principal" class="hidden lg:flex items-center gap-6 text-sm">
+        <a class="nav-link" href="#inicio">Inicio</a><a class="nav-link" href="#nosotros">Nosotros</a>
+        <a class="nav-link" href="#menu">Menú</a><a class="nav-link" href="#galeria">Galería</a>
+        <a class="nav-link" href="#resenas">Reseñas</a><a class="nav-link" href="#ubicacion">Ubicación</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+        <a href="#pedidos" class="btn btn-gold">Hacer pedido</a>
+      </nav>
+      <button id="menu-toggle" class="lg:hidden btn-icon" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden bg-negro border-t border-white/10 px-4 pb-5">
+      <ul class="flex flex-col">
+        <li><a class="m-link" href="#inicio">Inicio</a></li><li><a class="m-link" href="#nosotros">Nosotros</a></li>
+        <li><a class="m-link" href="#menu">Menú</a></li><li><a class="m-link" href="#galeria">Galería</a></li>
+        <li><a class="m-link" href="#resenas">Reseñas</a></li><li><a class="m-link" href="#ubicacion">Ubicación</a></li>
+        <li><a class="m-link" href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#pedidos" class="btn btn-gold w-full mt-3">Hacer pedido</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- B. HERO -->
+    <section id="inicio" class="relative min-h-[100svh] flex items-end pt-16">
+      <img src="assets/img/baguette.png" alt="Baguette de Los Tuchos Baguettes" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 hero-overlay"></div>
+      <div class="relative max-w-6xl mx-auto px-4 pb-14 pt-24 w-full">
+        <p class="text-mostaza font-medium mb-3">Awesome Since 2009</p>
+        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-[1.05] max-w-3xl">Los Tuchos Baguettes</h1>
+        <p class="mt-5 text-lg sm:text-xl text-calido/90 max-w-xl">Baguettes, papas rellenas, wraps y hamburguesas para cenar a gusto, a tu manera.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+          <span class="flex items-center gap-2"><span class="stars" aria-hidden="true">★★★★★</span><strong>4.6</strong> <span class="text-suave">(298 reseñas)</span></span>
+          <span class="text-suave">$100–$200 MXN por persona</span>
+        </div>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#menu" class="btn btn-gold">Explorar menú</a>
+          <a href="#pedidos" class="btn btn-outline">Pedidos / Reservaciones</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. NOSOTROS -->
+    <section id="nosotros" class="section reveal">
+      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="font-display text-3xl sm:text-4xl">El sabor que nos distingue</h2>
+          <p class="text-mostaza mt-2 font-medium">Awesome Since 2009</p>
+          <p class="mt-5 text-suave leading-relaxed">En Los Tuchos Baguettes encuentras una carta amplia: baguettes, papas rellenas, wraps, sándwiches, ensaladas y hamburguesas, además de guarniciones y bebidas para completar tu mesa.</p>
+          <p class="mt-4 text-suave leading-relaxed">Elige tu favorito, pídelo para comer en el lugar, recogerlo en la puerta o recibirlo con entrega sin contacto, y disfruta una cena a tu medida.</p>
+        </div>
+        <div class="img-frame aspect-[4/3]">
+          <img src="assets/img/local.png" alt="Ambiente y comida de Los Tuchos Baguettes" class="w-full h-full object-cover" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- D. MENÚ -->
+    <section id="menu" class="section bg-negro">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="font-display text-3xl sm:text-4xl">Menú completo</h2>
+        <p class="text-suave mt-2">Todos los precios están expresados en MXN.</p>
+        <div id="menu-tabs" role="tablist" aria-label="Categorías del menú" class="tabs mt-6"></div>
+        <div id="menu-panel" role="tabpanel" tabindex="0" aria-live="polite" class="mt-8"></div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section reveal">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="font-display text-3xl sm:text-4xl">Galería</h2>
+        <p class="text-suave mt-2">Platillos y bebidas de la casa.</p>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <figure class="gallery-card">
+            <img src="assets/img/baguette.png" alt="Baguettes de Los Tuchos Baguettes" class="w-full h-full object-cover" loading="lazy">
+            <figcaption>Baguettes</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/img/papas-rellenas.png" alt="Papas rellenas de Los Tuchos Baguettes" class="w-full h-full object-cover" loading="lazy">
+            <figcaption>Papas rellenas</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/img/hamburguesa.png" alt="Hamburguesa de Los Tuchos Baguettes" class="w-full h-full object-cover" loading="lazy">
+            <figcaption>Hamburguesas</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/img/bebidas.png" alt="Bebidas de Los Tuchos Baguettes" class="w-full h-full object-cover" loading="lazy">
+            <figcaption>Bebidas</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section bg-negro reveal">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="font-display text-3xl sm:text-4xl">Cómo disfrutarlo</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-5">
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2.5 1.5-3 5-3 8h3"/></svg>
+            <h3 class="text-xl font-bold mt-4">Consumo en el lugar</h3>
+            <p class="text-suave mt-2">Siéntate a disfrutar tu pedido en el restaurante.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8zM9 8a3 3 0 0 1 6 0"/></svg>
+            <h3 class="text-xl font-bold mt-4">Retiros en la puerta</h3>
+            <p class="text-suave mt-2">Recoge tu pedido directamente en la puerta del local.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7M7 19a1.5 1.5 0 1 0 0-.01M17 19a1.5 1.5 0 1 0 0-.01"/></svg>
+            <h3 class="text-xl font-bold mt-4">Entrega sin contacto</h3>
+            <p class="text-suave mt-2">Recibe tu pedido sin contacto directo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section id="resenas" class="section reveal">
+      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-[1fr_1.4fr] gap-10 items-center">
+        <div>
+          <h2 class="font-display text-3xl sm:text-4xl">Lo que dicen de nosotros</h2>
+          <div class="mt-6 flex items-end gap-4">
+            <span class="font-display text-6xl text-mostaza leading-none">4.6</span>
+            <div><div class="stars text-xl" role="img" aria-label="4.6 de 5 estrellas">★★★★★</div><p class="text-suave text-sm">298 reseñas</p></div>
+          </div>
+        </div>
+        <figure class="card">
+          <div class="stars" role="img" aria-label="5 estrellas">★★★★★</div>
+          <blockquote class="mt-3 text-lg leading-relaxed">“Hace años que consumo sus deliciosas cenas, hoy nuevamente fui a consumir y estuvo delicioso. Muchas gracias, han crecido como local, y no ha bajado la calidad de comida.”</blockquote>
+          <figcaption class="mt-4 flex items-center gap-3">
+            <strong>Elizabeth Gar</strong><span class="chip">Local Guide</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN Y CONTACTO -->
+    <section id="ubicacion" class="section bg-negro reveal">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="font-display text-3xl sm:text-4xl">Ubicación y contacto</h2>
+        <div id="contacto" class="mt-8 grid lg:grid-cols-2 gap-8">
+          <div class="space-y-5">
+            <div><h3 class="label">Dirección</h3><address class="not-italic mt-1">C. Puerto Ángel 1949, Col. San Marcos, C.P. 44330, Guadalajara, Jalisco.</address></div>
+            <div><h3 class="label">Teléfono</h3><a href="tel:+523331590510" class="mt-1 inline-block text-mostaza hover:text-dorado text-xl font-bold">33 3159 0510</a></div>
+            <div><h3 class="label">Horario</h3><p class="mt-1">Abre a partir de las 6:00 p.m.</p></div>
+            <div>
+              <h3 class="label">Redes sociales</h3>
+              <ul class="mt-2 flex flex-wrap gap-3">
+                <li><a class="social" href="https://www.facebook.com/Lostuchosgdl" target="_blank" rel="noopener noreferrer" aria-label="Facebook: /Lostuchosgdl">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.5-3.3h-3.2V8.6c0-.9.4-1.7 1.8-1.7h1.5V4.1S15.5 3.9 14.2 3.9c-2.6 0-4.3 1.600-4.300 4.500v2.300H7.300V14h2.900v8h3.300z"/></svg>/Lostuchosgdl</a></li>
+                <li><a class="social" href="https://www.instagram.com/Tuchosgdl" target="_blank" rel="noopener noreferrer" aria-label="Instagram: /Tuchosgdl">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg>/Tuchosgdl</a></li>
+              </ul>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=C.+Puerto+%C3%81ngel+1949%2C+San+Marcos%2C+44330+Guadalajara%2C+Jalisco" target="_blank" rel="noopener noreferrer">Ver en Google Maps</a>
+              <a class="btn btn-outline" href="tel:+523331590510">Llamar ahora</a>
+            </div>
+          </div>
+          <div class="img-frame aspect-[4/3] lg:aspect-auto lg:min-h-[320px]">
+            <iframe title="Mapa de Los Tuchos Baguettes" class="w-full h-full min-h-[300px]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=C.+Puerto+%C3%81ngel+1949%2C+San+Marcos%2C+44330+Guadalajara%2C+Jalisco&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="pedidos" class="section reveal">
+      <div class="max-w-2xl mx-auto px-4">
+        <h2 class="font-display text-3xl sm:text-4xl">Pedidos / Reservaciones</h2>
+        <p class="text-suave mt-2">Cuéntanos qué se te antoja y de qué manera lo quieres.</p>
+
+        <form id="order-form" class="card mt-8 space-y-5" novalidate>
+          <div>
+            <label for="nombre" class="label">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" class="field" required aria-describedby="err-nombre">
+            <p id="err-nombre" class="err" role="alert"></p>
+          </div>
+          <div>
+            <label for="telefono" class="label">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="33 1234 5678" class="field" required aria-describedby="err-telefono">
+            <p id="err-telefono" class="err" role="alert"></p>
+          </div>
+          <div>
+            <label for="servicio" class="label">Tipo de servicio</label>
+            <select id="servicio" name="servicio" class="field" required aria-describedby="err-servicio">
+              <option value="">Selecciona una opción</option>
+              <option>Consumo en lugar</option><option>Recoger</option><option>Domicilio</option>
+            </select>
+            <p id="err-servicio" class="err" role="alert"></p>
+          </div>
+          <div>
+            <label for="mensaje" class="label">Platillo o mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" class="field" placeholder="Producto, cantidad, indicaciones…" required aria-describedby="err-mensaje"></textarea>
+            <p id="err-mensaje" class="err" role="alert"></p>
+          </div>
+          <button type="submit" class="btn btn-gold w-full">Enviar solicitud</button>
+        </form>
+
+        <div id="confirm" class="card mt-8 hidden text-center" role="status" tabindex="-1">
+          <h3 id="confirm-title" class="font-display text-2xl text-mostaza"></h3>
+          <p class="mt-3 text-suave leading-relaxed">Tu solicitud se ha registrado correctamente en esta página. Para confirmar disponibilidad y detalles de tu pedido o reservación, comunícate directamente con Los Tuchos Baguettes al 33 3159 0510.</p>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="tel:+523331590510" class="btn btn-gold">Llamar al 33 3159 0510</a>
+            <button type="button" id="new-request" class="btn btn-outline">Nueva solicitud</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="bg-negro border-t border-white/10 pt-14 pb-8" style="padding-bottom:calc(2rem + env(safe-area-inset-bottom))">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+      <div>
+        <p class="font-display text-xl text-mostaza">Los Tuchos Baguettes</p>
+        <p class="text-sm text-suave">Awesome Since 2009</p>
+        <p class="mt-4 text-suave text-sm leading-relaxed">Baguettes, papas rellenas, wraps, sándwiches, ensaladas, hamburguesas y bebidas en Guadalajara.</p>
+        <div class="mt-4 flex gap-3 text-sm">
+          <a class="foot-link" href="https://www.facebook.com/Lostuchosgdl" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a class="foot-link" href="https://www.instagram.com/Tuchosgdl" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div>
+        <h2 class="label">Navegación y contacto</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a class="foot-link" href="#inicio">Inicio</a></li><li><a class="foot-link" href="#menu">Menú</a></li>
+          <li><a class="foot-link" href="#galeria">Galería</a></li><li><a class="foot-link" href="#ubicacion">Ubicación</a></li>
+          <li><a class="foot-link" href="#contacto">Contacto</a></li>
+          <li><a class="foot-link" href="tel:+523331590510">Tel. 33 3159 0510</a></li>
+          <li class="text-suave">C. Puerto Ángel 1949, Col. San Marcos, C.P. 44330, Guadalajara, Jalisco.</li>
+        </ul>
+      </div>
+      <!-- BLOQUE ACADÉMICO -->
+      <div id="datos-academicos" class="academic">
+        <h2 class="label">Información académica del alumno</h2>
+        <img src="assets/img/logo-cucei.png" alt="Logotipo del Centro Universitario de Ciencias Exactas e Ingenierías CUCEI" class="w-24 h-auto object-contain my-3 bg-white p-1 rounded" loading="lazy">
+        <dl class="text-sm space-y-1">
+          <div><dt class="inline text-suave">Nombre del alumno: </dt><dd class="inline">Omar Torres Hernández</dd></div>
+          <div><dt class="inline text-suave">Código de estudiante: </dt><dd class="inline">218767619</dd></div>
+          <div><dt class="inline text-suave">Carrera: </dt><dd class="inline">Ingeniería Informática</dd></div>
+          <div><dt class="inline text-suave">Materia: </dt><dd class="inline">Desarrollo de aplicaciones web en la nube y móviles</dd></div>
+          <div><dt class="inline text-suave">Profesor: </dt><dd class="inline">Mtro. Zeus Cobián</dd></div>
+          <div><dt class="inline text-suave">Calendario: </dt><dd class="inline">2026-B</dd></div>
+          <div><dt class="inline text-suave">Fecha: </dt><dd class="inline">29 de noviembre de 2026</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="max-w-6xl mx-auto px-4 mt-10 pt-6 border-t border-white/10 text-xs text-suave">© 2026 Los Tuchos Baguettes. Todos los derechos reservados.</p>
+  </footer>
+
+  <button id="to-top" class="to-top" aria-label="Volver al inicio de la página" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
